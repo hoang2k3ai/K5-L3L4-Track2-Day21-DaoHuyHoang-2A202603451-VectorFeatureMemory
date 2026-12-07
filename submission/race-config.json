@@ -1,1 +1,1 @@
-{"team": "hv2a202603451", "engine": "qd-int8", "opt": "m=16,ef_construct=64", "set": "ef=64"}
+{"team": "hv2a202603451", "engine": "pg-vchordrq", "opt": "lists=300,build_threads=4", "set": "probes=12"}

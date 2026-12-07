@@ -16,23 +16,5 @@
       "mem_mb": 1028.1
     },
     "ts": "2026-12-07 23:13:23"
-  },
-  "pg": {
-    "engine": "pg-vchordrq",
-    "build": {
-      "lists": "300",
-      "build_threads": "4"
-    },
-    "metrics": {
-      "load_s": 5.9,
-      "build_s": 11.3,
-      "plan_uses_index": true,
-      "table_mb": 380.8,
-      "index_mb": 394.5,
-      "live_rows": 95000,
-      "dead_rows": 0,
-      "mem_mb": 944.6
-    },
-    "ts": "2026-12-07 23:36:01"
   }
 }
